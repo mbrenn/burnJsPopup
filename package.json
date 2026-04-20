@@ -1,7 +1,7 @@
 {
   "name": "@mbrenn/burnjspopup",
   "description": "A simple JavaScript helper to create popups in HTML",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Martin Brenn<brenn@depon.net> (http://www.depon.net)",
   "devDependencies": {
     "@types/node": "^22.5.5",
