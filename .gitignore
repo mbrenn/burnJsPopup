@@ -174,3 +174,5 @@ tools/
 
 # Ignore Target Package
 mbrenn*.tgz
+
+.idea
