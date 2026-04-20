@@ -5,13 +5,16 @@
   "author": "Martin Brenn<brenn@depon.net> (http://www.depon.net)",
   "devDependencies": {
     "@types/node": "^22.5.5",
-    "typescript": "^5.6.2"
+    "clean-css-cli": "^5.6.3",
+    "typescript": "^5.6.2",
+    "uglify-js": "^3.19.3"
   },
-  
   "scripts": {
-    "build": "tsc"
+    "build": "tsc && npm run minify",
+    "minify": "npm run minify-js && npm run minify-css",
+    "minify-js": "uglifyjs dist/js/burnJsPopup.js -o dist/js/burnJsPopup.min.js --source-map \"url=burnJsPopup.min.js.map\"",
+    "minify-css": "cleancss -o dist/css/burnJsPopup.min.css dist/css/burnJsPopup.css"
   },
-
   "files": [
     "dist/**/*"
   ]

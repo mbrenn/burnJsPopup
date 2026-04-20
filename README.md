@@ -78,3 +78,16 @@ Here is a basic example of how to use BurnJsPopup:
 
 Contributions are welcome! Please open an issue or submit a pull request on GitHub.
 
+# Documentation
+
+## Folders
+
+| Folder | Description |
+| :--- | :--- |
+| `dist` | Contains the compiled and minified distribution files (JavaScript and CSS). |
+| `node_modules` | Contains external dependencies installed via npm. |
+| `src` | Contains the source code of the library, including TypeScript and CSS files. |
+| `src/web` | Contains an ASP.NET Core MVC project used for testing or demonstration. |
+| `tools` | Contains build tools and Cake addins. |
+
+
